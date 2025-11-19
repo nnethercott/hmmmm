@@ -15,6 +15,11 @@ dev = [
 [tool.semantic_release]
 version_toml = ["pyproject.toml:project.version"]
 commit_parser = "conventional"
+commit_message = "chore(release): release v{version}"
+tag_format = "innolab-ms-chat-bot-v{version}"
+build_command = """
+uv build .
+"""
 
 [tool.semantic_release.commit_parser_options]
 minor_tags = ["feat"]
