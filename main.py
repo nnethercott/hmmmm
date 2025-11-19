@@ -1,5 +1,5 @@
 def main():
-    print("Hello from test-semantic-release!")
+    print("Hello from nate!")
 
 
 if __name__ == "__main__":
